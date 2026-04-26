@@ -1,0 +1,9 @@
+# Compiled Go binaries
+examples/tcp-server
+examples/tcp-client
+examples/http-server
+examples/http-client
+
+# Runtime artifacts
+*.log
+*.pid
